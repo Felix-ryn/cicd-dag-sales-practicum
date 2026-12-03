@@ -14,3 +14,11 @@ Studi kasus: otomatisasi validasi dan deployment definisi DAG pemrosesan data pe
 Ikuti panduan lengkap pada `PANDUAN_PRAKTIKUM_CICD.md` (file MD terpisah dalam paket unduhan).
 
 > Catatan: DAG di proyek ini adalah representasi Python yang netral-platform, bukan DAG Apache Airflow. Tujuannya mempraktikkan alur CI/CD dan pemindahan file. Integrasi dengan platform orkestrasi tertentu memerlukan penyesuaian.
+
+## Fitur Update Sales Summary
+
+Pengembangan fitur tambahan pada praktikum CI/CD:
+
+- Menghitung rata-rata omzet per transaksi.
+- Mendukung kondisi dataset kosong.
+- Menambahkan unit test untuk validasi perhitungan rata-rata transaksi.
